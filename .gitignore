@@ -216,3 +216,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# === Sensitive / Personal files ===
+# Images (prevent accidental commit of personal photos, ID cards, certificates)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.gif
+*.tiff
+*.svg
+
+# Watermarked output files
+*_watermarked.*
+
+# Personal documents
+*.docx
+*.pdf
+*.xlsx
+*.pptx
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Keep .gitignore itself and markdown/code files
+!.gitignore
